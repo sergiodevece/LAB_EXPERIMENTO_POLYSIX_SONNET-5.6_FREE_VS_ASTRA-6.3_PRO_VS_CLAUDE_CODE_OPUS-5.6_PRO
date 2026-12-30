@@ -1,8 +1,14 @@
 # Cómo repetir la auditoría de LAB-PS6
 
+[Comparativa](../README.md) · [Opus y análisis espectral de los tres motores](opus/README.md) · [Registros de Opus](../registros/opus/)
+
+Para generar la descarga de los tres instrumentos desde la raíz, ejecuta `python3 pruebas/empaquetar.py`. El script verifica los tres HTML byte a byte.
+
+## Pruebas iniciales de Sonnet y Astra
+
 Los instrumentos funcionan sin instalar nada. Las pruebas opcionales se ejecutan desde la raíz del repositorio. Se comprobaron con Node.js 24.24.0, Python 3, NumPy 2.3.5, Playwright 1.62.0 y Chromium 143 en Linux. Los scripts extraen y ejecutan JavaScript de los HTML originales. Usa copias de confianza.
 
-## Motor y análisis espectral
+### Motor y análisis espectral
 
 En macOS o Linux, crea un entorno de Python e instala NumPy. Los scripts de Node utilizan módulos nativos.
 
@@ -35,7 +41,7 @@ diff -u registros/astra-dsp.txt pruebas/astra/resultsA
 
 Pueden cambiar las últimas cifras o el formato de impresión entre plataformas. Los registros son observaciones de los programas, no un recuento automático de aprobados.
 
-## Navegador y MIDI simulado
+### Navegador y MIDI simulado
 
 Con el entorno anterior activo, instala Playwright y Chromium. Si ya hay un Chromium compatible, se puede definir la variable de entorno `CHROMIUM_PATH` con la ruta al ejecutable y omitir la descarga del navegador.
 
