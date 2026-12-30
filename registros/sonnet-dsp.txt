@@ -1,0 +1,88 @@
+44100 Warm Analog Pad 0.66554 0.195144 panic tail 0
+44100 Vintage Strings 0.65274 0.159027 panic tail 0
+44100 Poly Brass 0.50266 0.100495 panic tail 0
+44100 Deep Bass 0.49399 0.104138 panic tail 0
+44100 Analog Lead 0.34777 0.09682 panic tail 0
+44100 Dream Ensemble 0.59403 0.149574 panic tail 0
+44100 Eighties Pluck 0.39859 0.016735 panic tail 0
+44100 Dark Atmosphere 0.54384 0.151606 panic tail 8e-8
+48000 Warm Analog Pad 0.65872 0.202044 panic tail 0
+48000 Vintage Strings 0.64422 0.162311 panic tail 0
+48000 Poly Brass 0.50873 0.097879 panic tail 0
+48000 Deep Bass 0.42876 0.101927 panic tail 0
+48000 Analog Lead 0.33562 0.100567 panic tail 0
+48000 Dream Ensemble 0.61997 0.152463 panic tail 0
+48000 Eighties Pluck 0.3755 0.015433 panic tail 0
+48000 Dark Atmosphere 0.58969 0.145532 panic tail 6e-8
+96000 Warm Analog Pad 0.66906 0.188597 panic tail 0
+96000 Vintage Strings 0.65247 0.162312 panic tail 0
+96000 Poly Brass 0.48836 0.102848 panic tail 0
+96000 Deep Bass 0.71032 0.113201 panic tail 0
+96000 Analog Lead 0.38505 0.099028 panic tail 0
+96000 Dream Ensemble 0.65252 0.148246 panic tail 0
+96000 Eighties Pluck 0.48135 0.0166 panic tail 0
+96000 Dark Atmosphere 0.61516 0.148418 panic tail 5e-8
+hold stuck { pk: 0.20076, rms: 0.06798, tail: 0.18687142, live: [ 60, 64, 67 ] }
+panic { pk: 0.15561, rms: 0.014261, tail: 0, live: [] }
+{
+  arp: 0,
+  first: true,
+  seq: [
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ]
+  ],
+  after: 0
+}
+{
+  arp: 0,
+  first: false,
+  seq: [
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ],
+    [ 60, 64, 67 ]
+  ],
+  after: 0.20179
+}
+{ arp: 1, first: true, seq: [ [], [], [], [], [], [] ], after: 0 }
+{ arp: 1, first: false, seq: [ [], [], [], [], [], [] ], after: 0 }
+{
+  pk: 0.47971,
+  rms: 0.138646,
+  tail: 0.34862089,
+  live: [ 48, 55, 60, 64, 67, 71 ]
+}
+steal {
+  pk: 0.38444,
+  rms: 0.134518,
+  tail: 0.3844392,
+  live: [ 72, 55, 60, 64, 67, 71 ]
+}
+release steal {
+  pk: 0.39543,
+  rms: 0.136827,
+  tail: 0.34168828,
+  live: [ 72, 73, 60, 64, 67, 71 ]
+}
+pattern 0 [
+  60, 64, 67, 60,
+  64, 67, 60, 64
+]
+pattern 1 [
+  67, 64, 60, 67,
+  64, 60, 67, 64
+]
+pattern 2 [
+  60, 64, 67, 64,
+  60, 64, 67, 64
+]
+arp hold first? true { pk: 0.17652, rms: 0.048107, tail: 0.08762202, live: [] }
+off { pk: 0, rms: 0, tail: 0, live: [] }
+arp hold first? false { pk: 0, rms: 0, tail: 0, live: [] }
+off { pk: 0, rms: 0, tail: 0, live: [] }

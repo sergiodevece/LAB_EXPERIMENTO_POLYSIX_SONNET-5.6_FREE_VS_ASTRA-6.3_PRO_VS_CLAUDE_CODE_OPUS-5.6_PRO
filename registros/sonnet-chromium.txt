@@ -1,0 +1,13 @@
+chromium 143.0.7499.0
+{'knobs': 21, 'sw': 11, 'keys': 37}
+{'state': 'running', 'fallback': False, 'sounding': [60], 'sr': 44100}
+Dream 3
+shift False 0.6 0.7000000000000003
+shift True 0.7000000000000003 0.715
+stored [0.715, 3, 0.6]
+touch [48, 52, 55]
+touch off []
+poly [60, 64, 67]
+hold after {'sounding': [60, 64, 67], 'src': [], 'hold': 0, 'arp': 0}
+panic []
+next note [60]

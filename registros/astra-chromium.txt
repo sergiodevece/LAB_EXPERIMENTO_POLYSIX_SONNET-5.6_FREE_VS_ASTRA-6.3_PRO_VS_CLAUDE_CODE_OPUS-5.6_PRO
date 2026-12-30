@@ -1,0 +1,18 @@
+chromium 143.0.7499.0
+{'knobs': 21, 'sw': 9, 'keys': 37}
+{'state': 'running', 'node': 'AudioWorkletNode', 'sr': 44100, 'currentStatus': {'mask': 7, 'step': -1, 'latched': [60, 64, 67]}}
+held {'mask': 7, 'step': -1, 'latched': [60, 64, 67]}
+released {'mask': 0, 'step': -1, 'latched': []}
+shift False 2200 4510.000355
+shift True 4510.000355 4926.185468
+stored [4926.185468, 'ensemble', 0.16]
+touch {'mask': 7, 'step': -1, 'latched': [48, 52, 55]}
+touch off {'mask': 7, 'step': -1, 'latched': []}
+midi pedal [0.7874015748031497, 1, {'id': 4, 'note': 60, 'vel': 0.7086614173228346, 'pedal': True}, {'mask': 8, 'step': -1, 'latched': [60]}]
+pedal release {'mask': 8, 'step': -1, 'latched': []}
+before CC {'mask': 56, 'step': -1, 'latched': [60, 69, 64]}
+after CC123 ch1 [0, 0, {'mask': 0, 'step': -1, 'latched': []}]
+changed [False, True]
+disconnect [None, {'mask': 0, 'step': -1, 'latched': []}]
+poweroff suspended
+poweron running

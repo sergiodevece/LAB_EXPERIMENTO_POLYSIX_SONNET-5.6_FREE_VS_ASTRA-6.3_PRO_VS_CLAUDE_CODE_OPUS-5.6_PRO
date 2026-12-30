@@ -1,0 +1,180 @@
+Actúa como un ingeniero senior especializado en desarrollo de
+sintetizadores virtuales, procesamiento digital de señales (DSP),
+programación de audio en tiempo real y diseño de interfaces
+profesionales para instrumentos musicales.
+
+ENCARGO DE INGENIERÍA
+
+Desarrolla un sintetizador polifónico virtual completamente
+funcional denominado LAB-PS6, inspirado en la arquitectura y
+el carácter sonoro del Korg Polysix de 1981, con identidad
+visual propia.
+
+El instrumento debe entregarse terminado en una única
+intervención.
+
+1. TECNOLOGÍA
+
+- HTML5, CSS y JavaScript.
+- Web Audio API nativa.
+- Un único archivo HTML autocontenido y descargable.
+- Sin dependencias externas.
+- Sin servidores ni instalaciones.
+- Funcionamiento local sin conexión a Internet.
+- Compatible con Chrome y Safari en macOS, en la medida
+  en que sus respectivas API lo permitan.
+
+2. MOTOR DE SÍNTESIS
+
+- Polifonía real de seis voces independientes.
+- Gestión inteligente del robo de voces.
+- Afinación estándar A4 = 440 Hz.
+- Un oscilador principal por voz.
+- Formas de onda Saw, Pulse y PWM.
+- Selector de octavas 16', 8' y 4'.
+- Control de anchura de pulso.
+- Modulación de anchura de pulso.
+- Suboscilador OFF, -1 octava y -2 octavas.
+- Ligera deriva analógica independiente por voz.
+- Modo Poly y modo Unison con Detune.
+
+3. FILTRO
+
+- Filtro paso bajo resonante por voz.
+- Pendiente aproximada de 24 dB/octava.
+- Cutoff.
+- Resonance.
+- Intensidad de envolvente bipolar.
+- Keyboard Tracking.
+- Saturación suave controlada.
+
+4. ENVOLVENTE Y AMPLIFICACIÓN
+
+- Envolvente ADSR independiente por voz.
+- Attack, Decay, Sustain y Release.
+- Aplicación al filtro y al amplificador.
+- Selector de amplificación ENV/GATE.
+- Volumen general.
+
+5. MODULATION GENERATOR
+
+- LFO con frecuencia regulable.
+- Intensidad regulable.
+- Tiempo de entrada progresiva.
+- Destino seleccionable entre VCO, VCF y VCA.
+
+6. EFECTOS ESTÉREO
+
+- OFF.
+- Chorus.
+- Phaser.
+- Ensemble.
+- Control de velocidad e intensidad.
+
+Presta especial atención al efecto Ensemble. Debe aportar
+amplitud, movimiento, profundidad y riqueza armónica,
+evitando una modulación excesivamente artificial.
+
+7. ARPEGIADOR
+
+- Activación y desactivación.
+- Modos UP, DOWN y UP/DOWN.
+- Rango de una, dos y tres octavas.
+- Tempo regulable en BPM.
+- Función HOLD.
+- Temporización estable mediante el reloj de audio.
+
+8. INTERPRETACIÓN
+
+- Teclado virtual de tres octavas.
+- Interpretación mediante ratón.
+- Interpretación mediante teclado del ordenador.
+- Soporte multitáctil.
+- Entrada MIDI mediante Web MIDI API cuando esté disponible.
+- Selector de dispositivo MIDI.
+- Indicación visual de las notas pulsadas.
+- Botón PANIC para detener todas las voces.
+
+9. PRESETS
+
+Incluye al menos ocho presets de fábrica diseñados
+musicalmente y claramente diferenciados.
+
+- Warm Analog Pad.
+- Vintage Strings.
+- Poly Brass.
+- Deep Bass.
+- Analog Lead.
+- Dream Ensemble.
+- Eighties Pluck.
+- Dark Atmosphere.
+
+Permite guardar y recuperar presets de usuario mediante
+almacenamiento local cuando esté disponible.
+
+10. DISEÑO VISUAL
+
+Diseña una interfaz de instrumento hardware profesional
+de principios de los años 80.
+
+- Panel metálico azul marino oscuro.
+- Laterales de madera natural.
+- Potenciómetros tridimensionales de aspecto realista.
+- Indicadores de posición.
+- Botones físicos con sensación de profundidad.
+- LED de estado.
+- Serigrafía técnica de alta legibilidad.
+- Distribución lógica por módulos.
+- Sombras, iluminación y materiales coherentes.
+- Teclado de aspecto realista.
+- Identidad visual LAB-PS6.
+- Marca VITALAB AUDIO PRO.
+- Diseño optimizado para pantallas de ordenador.
+
+Los potenciómetros deben funcionar mediante arrastre
+vertical, mostrar su valor y permitir un ajuste preciso.
+
+Evita el aspecto de dashboard web convencional.
+El resultado debe transmitir la sensación de estar
+utilizando un instrumento musical de estudio.
+
+11. CALIDAD DE INGENIERÍA
+
+- Evitar clics y discontinuidades audibles.
+- Suavizar los cambios de parámetros.
+- Evitar notas colgadas.
+- Gestionar correctamente la liberación de recursos.
+- Evitar acumulación de nodos de audio.
+- Mantener niveles de salida seguros.
+- Evitar clipping digital.
+- Permitir modificar parámetros durante la interpretación.
+- Mantener la estabilidad al cambiar de preset.
+- Todos los controles visibles deben tener funcionalidad real.
+
+12. ENTREGA
+
+Entrega directamente el instrumento completo y funcional
+como archivo HTML descargable.
+
+No necesito una explicación teórica ni un plan de desarrollo.
+No solicites confirmaciones ni dividas el trabajo en fases.
+No dejes funciones pendientes, pseudocódigo ni controles
+decorativos sin implementar.
+
+Administra eficientemente tu presupuesto de generación
+para completar el proyecto en una única respuesta.
+
+Prioriza, por este orden:
+
+1. Funcionamiento y estabilidad.
+2. Calidad sonora.
+3. Funcionalidad de los controles.
+4. Calidad estética.
+
+Antes de entregar, revisa internamente la coherencia del
+código, las conexiones del motor de audio y los posibles
+errores de ejecución.
+
+Al finalizar, indica brevemente qué has podido verificar
+realmente y qué limitaciones técnicas presenta el instrumento.
+No declares pruebas que no hayas realizado.
